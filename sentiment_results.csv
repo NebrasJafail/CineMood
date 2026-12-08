@@ -1,0 +1,4 @@
+,accuracy,macro_f1,n_neutral,sec_per_review,parameters_M
+siebert_large,0.97,0.97,0.0,2.357,355.362
+twitter_roberta,0.7,0.777,20.0,0.621,124.648
+nlptown_stars,0.73,0.815,21.0,0.676,167.36
