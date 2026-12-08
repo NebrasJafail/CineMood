@@ -22,8 +22,8 @@ p, label, .stMarkdown { color: #F5E6C8 !important; }
 """, unsafe_allow_html=True)
 
 SENTIMENT_MODELS = {
-    "SiEBERT (RoBERTa-large)": "siebert/sentiment-roberta-large-english",
-    "Twitter RoBERTa": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "Twitter RoBERTa (fast)": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "SiEBERT (most accurate, slower)": "siebert/sentiment-roberta-large-english",
     "NLPTown (1-5 stars)": "nlptown/bert-base-multilingual-uncased-sentiment",
 }
 ZERO_SHOT_MODEL = "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli"
@@ -42,7 +42,7 @@ def to_sentiment(label):
     return "neutral"
 
 
-@st.cache_resource
+@st.cache_resource(max_entries=1)   # keep one sentiment model in memory (Streamlit Cloud has limited RAM)
 def load_sentiment(model_name):
     return pipeline("text-classification", model=model_name)
 
