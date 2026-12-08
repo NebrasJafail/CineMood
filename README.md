@@ -2,10 +2,12 @@
 
 **Nebras Jafail** | GA Data Science Bootcamp | Hugging Face Lab
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Try%20CineMood-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://cinemood-nebras.streamlit.app)
+
 Files:
 - `Nebras_Jafail_Movie_Reviews_Pretrained.ipynb`: the complete experiment
 - `zero_shot_labeled.csv`: 40 reviews labeled by topic (labeled with AI assistance, then reviewed by me)
-- `app.py`: Streamlit app (`streamlit run app.py`)
+- `app.py`: Streamlit app (`streamlit run app.py`), live at https://cinemood-nebras.streamlit.app
 - `requirements.txt`: libraries
 
 ## 1. Problem Definition
