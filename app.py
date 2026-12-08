@@ -18,6 +18,15 @@ p, label, .stMarkdown { color: #F5E6C8 !important; }
 .big { font-size: 3rem; margin: 0; }
 .label { font-size: 1.4rem; color: #D4AF37; font-weight: bold; margin: 0; }
 .small { font-size: 0.9rem; opacity: 0.8; margin: 0; }
+/* text you type: dark text on a light box so it is readable */
+    .stTextArea textarea, .stTextInput input {
+        color: #2B0A14 !important; background: #FFF8E7 !important; caret-color: #2B0A14;
+    }
+    .stTextArea textarea::placeholder { color: #9C7B6B !important; opacity: 1; }
+    .stButton > button p, .stDownloadButton > button p { color: #2B0A14 !important; font-weight: bold; }
+    .result-card p { color: #F5E6C8 !important; }
+    .result-card .label { color: #D4AF37 !important; }
+    
 </style>
 """, unsafe_allow_html=True)
 
