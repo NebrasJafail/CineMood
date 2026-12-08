@@ -1,11 +1,13 @@
-transformers
-datasets
-torch
-huggingface_hub
-sentencepiece
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
 pandas
 numpy
+transformers
+torch
+sentencepiece
+protobuf
+huggingface_hub
+datasets
 scikit-learn
 matplotlib
 seaborn
-streamlit
